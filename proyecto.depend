@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1765076220 source:d:\proyectos\ucsp\c++ codeb\proyecto\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	"funciones.h"
+	"estructuras.h"
+
+1765071022 d:\proyectos\ucsp\c++ codeb\proyecto\funciones.h
+	<string>
+
+1765071030 d:\proyectos\ucsp\c++ codeb\proyecto\estructuras.h
+	<string>
+
